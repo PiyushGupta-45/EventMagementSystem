@@ -1,0 +1,5 @@
+com\ncu\school\apigateway\dto\AuthDto.class
+com\ncu\school\apigateway\config\AuthGlobalFilter.class
+com\ncu\school\apigateway\config\AuthHeaderFactory.class
+com\ncu\school\apigateway\config\GatewayConfig.class
+com\ncu\school\apigateway\ApigatewayApplication.class

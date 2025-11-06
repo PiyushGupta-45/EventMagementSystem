@@ -1,0 +1,113 @@
+# ==========================
+# BUILD FILES & DEPENDENCIES
+# ==========================
+/target/
+/build/
+/out/
+/bin/
+
+# Maven wrapper & logs
+.mvn/
+mvnw*
+!mvnw.cmd
+!mvnw
+
+# Gradle (if ever used)
+.gradle/
+*.gradle
+!gradle-wrapper.properties
+
+# ==========================
+# ENVIRONMENT / SECRETS
+# ==========================
+# .env files contain tokens, credentials
+.env
+.env.*
+# local database credentials
+application-local.properties
+application-dev.properties
+application-test.properties
+
+# ==========================
+# IDE & TOOL SETTINGS
+# ==========================
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# ==========================
+# OS / SYSTEM FILES
+# ==========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ==========================
+# ARCHIVES / TEMP FILES
+# ==========================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ==========================
+# LOGS / DUMPS
+# ==========================
+*.log
+logs/
+hs_err_pid*
+replay_pid*
+
+# ==========================
+# SPRING BOOT / CONFIG SERVER
+# ==========================
+# Compiled classes
+*.class
+
+# Token / credential storage
+application.properties.bak
+application.yml.bak
+
+# Local config repositories
+/config-files/
+/local-config/
+/tmp-config/
+
+# ==========================
+# GIT / CI
+# ==========================
+# Exclude build cache, test coverage, and runtime files
+/.idea/
+/node_modules/
+/coverage/
+/dist/
+/.apt_generated/
+/.springBeans/
+
+# Ignore JetBrains HTTP client temp files
+httpRequests/
